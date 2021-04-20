@@ -12,4 +12,4 @@ I chose this course because I wanted to learn more about coding and software dev
 4. [App04: Social Network](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/wiki/Console-App-04-Social-Network)
 
 ## Course Work Assessment Part B
-5. [App05: Monogame](https://github.com/Tyronne282/App05_MonoGame/wiki) 
+5. [App05: Monogame](https://github.com/Tyronne282/App05_MonoGame/wiki/Console-App-05-MonoGame) 
