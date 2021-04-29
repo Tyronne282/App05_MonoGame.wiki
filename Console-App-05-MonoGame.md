@@ -34,21 +34,23 @@ The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*<br><br>
 
-![](https://github.com/Tyronne282/App05_MonoGame/blob/master/Documentaion/Monogame%20Use%20case.jpg)
+![](https://github.com/Tyronne282/App05_MonoGame/blob/master/Documentaion/Monogame%20Use%20case%20Update.png)
 
 | Use Case | Actor | Description |
 |:---:|:---:|-----|
 | Move Character | Player | The player can move their character using the arrow keys, moving in 3 directions (up, left, right) and they can't go beyond the boundary. If they try to, it'll act as an invisible wall preventing them from going further. |
 | Spawn Coin | Computer | The game will spawn coins when a new platform comes onto screen onto the screen, with coins being different colors with copper being 10 points, silver being 50 points and gold being 100 points. |
-| Spawn Enemy | Computer | The game will spawn enemy sprites random platforms and if the palyer touces the enemy they will lose points. |
+| Spawn Enemy | Computer | The game will spawn enemy sprites on random platforms and if the player touches the enemy they will lose points. |
 | Move Enemy | Computer | After an enemy has been spawned, they will move back and forth at a random pace. |
 | Play Music | Computer | As soon as the game starts, background music will be played. |
 | Pick Up Coin | Player | The player can collect coins by walking over them, which will play a sound effect and remove the coin from the screen. |
-| Increase Score | Player | When the player picks up a coin, their score will be increased based on the coin and this change is reflected in the player's HUD showing their current score. Should they reach a certain score threshold (currently set to 500), they will win the game. |
+| Increase Score | Player | When the player picks up a coin, their score will be increased based on the coin, and this change is reflected in the player's HUD showing their current score. Should they reach a certain score threshold (currently set to 500), they will win the game. |
 | Damage Player | Computer | If the enemy then manages to land a hit on the player by touching them, the player's health will decrease and this will be shown on their HUD. If their health drops all the way to 0, the game will end. |
 | Fire Projectile | Player | The player can press the space bar to fire projectiles. |
 | Move Projectile | Player | When the player holds down the space bar, projectiles are fired in a straight line from where they are currently positioned. |
-| Damage Enemy | Player | If the player fires projectiles which hits an enemy, the enemy will be killed and disappear from the screen. |
+| Damage Enemy | Player | If the player fires projectiles that hit an enemy, the enemy will be killed and disappear from the screen. |
+| Win Game | Player | When the player has picked up enough coins to get to 500 points they win the game |
+| Lose Game | Player| When the player health reaches 0 then they lose the game and have to restart the game |
 # Game Class Diagram
 ## Initial Software Design (20 Marks)
 *This must be created before coding starts and your tutor should mark it before you start coding in week 11*<br><br>
