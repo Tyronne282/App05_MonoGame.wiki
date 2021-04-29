@@ -36,7 +36,6 @@ The majority of the marks > 70% are for a simple working game.
 
 ![](https://github.com/Tyronne282/App05_MonoGame/blob/master/Documentaion/Monogame%20Use%20case.jpg)
 
-![App05 Use Case Diagram](https://github.com/BNU-CO453-JasonH/App05MonoGame/blob/master/Documentation/App05%20Use%20Case%20Diagram.jpg)
 # Game Class Diagram
 ## Initial Software Design (20 Marks)
 *This must be created before coding starts and your tutor should mark it before you start coding in week 11*<br><br>
