@@ -33,6 +33,9 @@ PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF 
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*<br><br>
+
+![](https://github.com/Tyronne282/App05_MonoGame/blob/master/Documentaion/Monogame%20Use%20case.jpg)
+
 ![App05 Use Case Diagram](https://github.com/BNU-CO453-JasonH/App05MonoGame/blob/master/Documentation/App05%20Use%20Case%20Diagram.jpg)
 # Game Class Diagram
 ## Initial Software Design (20 Marks)
